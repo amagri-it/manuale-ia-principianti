@@ -18,6 +18,7 @@ Qui non c'è il testo del manuale: ci sono le prove da eseguire e ciò che hanno
 | `requirements.txt` | Le librerie da installare |
 | `requirements-provati.txt` | Le versioni esatte con cui sono stati scritti gli output del manuale |
 | `verifica/` | I registri della verifica agentica: tutto il codice rieseguito da un agente e confrontato con il manuale |
+| `ERRATA.md` | Gli errori noti del manuale, con la correzione |
 
 ## Come si usa
 
@@ -76,4 +77,6 @@ Il testo del manuale, le figure e l'impaginazione non sono in questo repository 
 
 ## Segnalazioni
 
-Hai trovato un numero che non torna o un errore nel codice? Apri una segnalazione qui su GitHub, indicando la prova, il tuo sistema e le versioni delle librerie.
+Hai trovato un errore, o un numero che non torna? Prima guarda [ERRATA.md](ERRATA.md): forse è già noto. Se non c'è, apri una segnalazione nella scheda **Issues** di questa pagina e scegli uno dei due moduli: «Errore nel manuale o nel codice» oppure «I miei numeri sono diversi». Le domande dei moduli ti dicono che cosa scrivere. Per aprire una segnalazione serve un account GitHub, gratuito.
+
+È un progetto personale: leggo tutte le segnalazioni e rispondo appena posso, ma non sempre subito. Le correzioni finiscono in `ERRATA.md` e, quando serve, nel file di stampa del manuale.

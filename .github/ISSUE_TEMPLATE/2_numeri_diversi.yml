@@ -1,0 +1,42 @@
+name: I miei numeri sono diversi
+description: Hai eseguito una prova e l'output non coincide con quello scritto nel manuale.
+title: "[Numeri] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prima di scrivere, due controlli veloci.
+        1. I **tempi** e la **memoria** cambiano sempre da un computer all'altro: non sono un errore.
+        2. Se cambia un altro numero, prova con le versioni esatte delle librerie: `pip install -r requirements-provati.txt` (Appendice G del manuale).
+        Se i numeri restano diversi, scrivi qui: è proprio la verifica che il manuale ti insegna a fare.
+  - type: input
+    id: prova
+    attributes:
+      label: Quale prova
+      description: Per esempio «Prova 3.3» oppure «I.7c (D11_bm25.py)».
+    validations:
+      required: true
+  - type: textarea
+    id: ottenuto
+    attributes:
+      label: L'output che hai ottenuto
+      description: Copia tutto l'output, così com'è.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: versioni
+    attributes:
+      label: Le versioni
+      description: |
+        Con l'ambiente attivo, esegui questo comando e incolla quello che stampa:
+        python --version; pip list
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Il tuo sistema
+      description: Per esempio «Ubuntu dentro Windows 11», «macOS 15», «Linux Mint».

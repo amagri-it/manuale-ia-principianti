@@ -1,0 +1,35 @@
+name: Errore nel manuale o nel codice
+description: Un refuso, una frase sbagliata, un programma che si ferma, un comando che non funziona.
+title: "[Errore] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Ogni errore segnalato diventa una correzione per chi legge dopo di te.
+        Prima di scrivere, guarda il file [ERRATA.md](https://github.com/amagri-it/manuale-ia-principianti/blob/main/ERRATA.md): forse l'errore è già noto.
+  - type: input
+    id: dove
+    attributes:
+      label: Dove
+      description: Pagina, sezione o nome della prova (per esempio «pagina 42, Prova 4.4» oppure «Appendice G, G.6»).
+    validations:
+      required: true
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Che cosa c'è scritto, e che cosa non va
+      description: Copia la frase o il comando del manuale e spiega che cosa ti sembra sbagliato.
+    validations:
+      required: true
+  - type: textarea
+    id: messaggio
+    attributes:
+      label: Il messaggio di errore, se c'è
+      description: Copia tutto il messaggio, in particolare l'ultima riga. Si incolla così com'è.
+      render: text
+  - type: input
+    id: sistema
+    attributes:
+      label: Il tuo sistema
+      description: Per esempio «Ubuntu dentro Windows 11», «macOS 15», «Linux Mint». Se non lo sai, scrivi solo il computer che usi.
