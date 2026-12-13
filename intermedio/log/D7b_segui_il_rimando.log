@@ -1,0 +1,9 @@
+file ISTAT sha256 7e1da965f6ff6b2b; 3257 documenti; 150 domande; hash del campione 8dfe231d3c2a
+
+Risposta esatta sulle 150 domande di esclusione
+  cercare il codice giusto (TF-IDF, primo documento)           : 0.03
+  seguire il rimando tra i primi  1 documenti                    : 0.33   (il documento che contiene la nota è tra i primi 1: 0.29)
+  seguire il rimando tra i primi  3 documenti                    : 0.55   (il documento che contiene la nota è tra i primi 3: 0.51)
+  seguire il rimando tra i primi  5 documenti                    : 0.64   (il documento che contiene la nota è tra i primi 5: 0.60)
+  seguire il rimando tra i primi 10 documenti                    : 0.80   (il documento che contiene la nota è tra i primi 10: 0.79)
+  cercare direttamente tra TUTTE le note di esclusione          : 0.94   <- troppo facile: la domanda è la nota

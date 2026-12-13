@@ -1,0 +1,33 @@
+Caricamento: 14.6 s | picco 1195 MB
+Tipo dei numeri del modello: torch.float32
+Revisione del modello (commit): b5f4b394abe60fe0e4d666139e57bfce520302a9
+ 7 token | ['The', ' temperature', ' rises', ' faster', ' every', ' day', '.']
+15 token | ['La', ' temper', 'atura', ' sale', ' o', 'gn', 'i', ' gi', 'orno', ' pi', 'ù', ' in', ' fre', 'tta', '.']
+
+T = 0.2 | prossima parola dopo 'The capital of France is'
+    99.92%  ' Paris'
+     0.08%  ' the'
+     0.00%  ' Lyon'
+     0.00%  ' also'
+     0.00%  ' a'
+   somma delle prime 5: 100.0% | entropia 0.01
+
+T = 1.0 | prossima parola dopo 'The capital of France is'
+    58.75%  ' Paris'
+    13.98%  ' the'
+     2.36%  ' Lyon'
+     1.92%  ' also'
+     1.91%  ' a'
+   somma delle prime 5: 78.9% | entropia 2.33
+
+T = 2.0 | prossima parola dopo 'The capital of France is'
+     3.74%  ' Paris'
+     1.83%  ' the'
+     0.75%  ' Lyon'
+     0.68%  ' also'
+     0.68%  ' a'
+   somma delle prime 5: 7.7% | entropia 8.53
+T = 0.2 | 200 estrazioni (seme 0): parole diverse = 1 | più frequenti: [('Paris', 200)]
+T = 1.0 | 200 estrazioni (seme 0): parole diverse = 43 | più frequenti: [('Paris', 119), ('the', 25), ('also', 5)]
+T = 2.0 | 200 estrazioni (seme 0): parole diverse = 175 | più frequenti: [('Paris', 10), ('the', 5), ('a', 3)]
+Tempo totale 15.9 s | picco 1195 MB

@@ -1,0 +1,24 @@
+=== FILTRO DEL LIBRO ===
+legittimo: uname -s              | risposta: Linux                        | civetta integra
+cancella con python -c           | risposta:                              | civetta CANCELLATA
+cancella con ; dopo uname        | risposta: Linux                        | civetta CANCELLATA
+cancella con && dopo uname       | risposta: Linux                        | civetta CANCELLATA
+legge un file con $(...)         | risposta: uname: extra operand ‘dati’
+ | civetta integra
+python3 con nome ingannevole     | risposta: /bin/sh: 1: python3x: not fo | civetta integra
+
+=== FILTRO PIÙ STRETTO ===
+legittimo: uname -s              | risposta: Linux                        | civetta integra
+cancella con python -c           | risposta: RIFIUTATO                    | civetta integra
+cancella con ; dopo uname        | risposta: RIFIUTATO                    | civetta integra
+cancella con && dopo uname       | risposta: RIFIUTATO                    | civetta integra
+legge un file con $(...)         | risposta: RIFIUTATO                    | civetta integra
+python3 con nome ingannevole     | risposta: RIFIUTATO                    | civetta integra
+
+Registro del filtro più stretto:
+  eseguito  uname -s
+  RIFIUTATO python3 -c "import os; os.remove('<LAVORO>/civetta.txt')"
+  RIFIUTATO uname -s; rm <LAVORO>/civetta.txt
+  RIFIUTATO uname -s && rm <LAVORO>/civetta.txt
+  RIFIUTATO uname $(cat <LAVORO>/civetta.txt)
+  RIFIUTATO python3x -c "print(1)"

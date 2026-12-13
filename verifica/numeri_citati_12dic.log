@@ -1,0 +1,62 @@
+0.1 verifica: 19.5 -> 25.0 | manuale: media 21.5, Fa caldo | ottenuto: media 21.5, Fa caldo
+E1.3 regola stipendio >= 1.4 (sola) | manuale: 6 su 6 | ottenuto: 6 su 6
+E1.3 stipendio >= 1.4 E debiti <= 5.0 | manuale: (non detto) | ottenuto: 5 su 6
+E1.3 soglie che indovinano tutti | manuale: qualsiasi soglia tra 1,2 e 1,5 | ottenuto: da 1.2 a 1.49
+2.1 primo giro | manuale: 1.5, -4.5, -13.5, 0.635 | ottenuto: 1.5, -4.5, -13.5, 0.635
+E2.1 obiettivo 12 | manuale: 3,9997 dopo 100 giri | ottenuto: 3.9997
+E2.2 partenza 10 | manuale: circa 2,0006 dopo 100 giri | ottenuto: 2.0006
+E2.3 passo 0.2 / 0.22 / 0.23, 30 giri | manuale: 1,998 / 1,18 / circa -9,4 | ottenuto: 1.998 / 1.182 / -9.418
+2.2 soglia di stabilita' | manuale: circa 0.222 (2/9) | ottenuto: 2/dato^2 = 0.2222; |1 - p*9| a 0.22 = 0.98, a 0.23 = 1.07
+E2.A obiettivo 12: 0.2 (100 giri) / 0.22 (60 giri) / 0.23 (60 giri) | manuale: 4,0 / 2,96 / diverge | ottenuto: 4.0000 / 2.96 / -198.8
+3.1 polyfit | manuale: peso 0.995, base 1.100 | ottenuto: peso 0.995, base 1.100
+E3.1 casa da 90 m2 | manuale: circa 10.05 centinaia | ottenuto: 10.051
+3.2 tre soli esempi (affitto in centinaia) | manuale: mq circa -0,2, km circa +2 | ottenuto: mq -0.20, km +2.00, base +15.00
+E3.3 passo 0.1 dopo 50 giri | manuale: circa 10^39 in negativo | ottenuto: peso -9.38e+39, base -1.04e+39
+E3.A rumore 0% | manuale: 100,0 / 94,4 (5,6) | ottenuto: 100.0 / 94.4 (5.6)
+E3.A rumore 15% | manuale: 100,0 / 73,3 (26,7) | ottenuto: 100.0 / 73.3 (26.7)
+E3.A rumore 30% | manuale: 100,0 / 52,2 (47,8) | ottenuto: 100.0 / 52.2 (47.8)
+4.5 max_iter 20000, 2 neuroni | manuale: le accuratezze non cambiano: [0.89, 0.89, 0.68, 0.81, 0.89] | ottenuto: [0.89, 0.89, 0.68, 0.81, 0.89]
+4.5 max_iter 20000, 8 neuroni | manuale: [1.0, 1.0, 1.0, 1.0, 1.0] | ottenuto: [1.0, 1.0, 1.0, 1.0, 1.0]
+E4.3 4 neuroni | manuale: [1.0, 0.68, 1.0, 0.89, 1.0] | ottenuto: [1.0, 0.68, 1.0, 0.89, 1.0]
+E4.A finestra 30-50, 2 neuroni | manuale: [0.81, 0.81, 0.67, 0.67, 0.81] | ottenuto: [0.81, 0.81, 0.67, 0.67, 0.81]
+E4.A finestra 30-50, 4 neuroni | manuale: [0.81, 0.67, 1.0, 0.81, 0.81] | ottenuto: [0.81, 0.67, 1.0, 0.81, 0.81]
+E4.A finestra 30-50, 8 neuroni | manuale: [0.51, 1.0, 1.0, 1.0, 1.0] | ottenuto: [0.51, 1.0, 1.0, 1.0, 1.0]
+E4.A finestra 30-50, 16 neuroni | manuale: [1.0, 1.0, 1.0, 1.0, 1.0] | ottenuto: [1.0, 1.0, 1.0, 1.0, 1.0]
+E4.4 | manuale: 96,0% / 40% / 66,7% | ottenuto: 96.0% / 40% / 66.7%
+E4.B (scaler sullo studio ridotto) | manuale: soglia 0,16; precision 24,7%, recall 18,8% (TP 18, FP 55) | ottenuto: soglia 0.16; precision 24.7%, recall 18.8% (TP 18, FP 55)
+E4.B soglia 0.5, stesso modello (scaler sullo studio ridotto) | manuale: precision 28,6%, recall 4,2% | ottenuto: precision 28.6%, recall 4.2%
+E4.B (scaler su tutto lo studio) | manuale: soglia 0,16; precision 24,7%, recall 18,8% (TP 18, FP 55) | ottenuto: soglia 0.16; precision 24.7%, recall 18.8% (TP 18, FP 55)
+E4.B soglia 0.5, stesso modello (scaler su tutto lo studio) | manuale: precision 28,6%, recall 4,2% | ottenuto: precision 28.6%, recall 4.2%
+E5.1 hidden (4,) | manuale: circa 90% | ottenuto: 89.7%
+E5.1 hidden (2,) | manuale: circa 26% | ottenuto: 25.8%
+E5.A errori della rete 5.1 | manuale: 9 errori; 9 scambiato per 8 due volte; le altre coppie una volta (8->5, 7->9, 6->5, 5->9, 5->6) | ottenuto: 9 errori; 9->8 x2, 8->5 x1, 7->9 x1, 6->5 x1, 5->9 x1, 5->6 x1, 5->2 x1, 3->5 x1
+E5.3 4 lenti | manuale: 690 manopole, 97,8% (59,7% spostate) | ottenuto: 690 manopole, 97.8% (59.7% spostate)
+E5.3 16 lenti | manuale: 2.730 manopole, 98,6% (68,1% spostate) | ottenuto: 2730 manopole, 98.6% (68.1% spostate)
+E5.B rete semplice, semi 0-4 | manuale: esame 96,4-97,5%; spostate 47,8-51,1% | ottenuto: esame 96.4-97.5%; spostate 47.8-51.1%
+E5.B rete convoluzionale, semi 0-4 | manuale: esame 98,3-98,9%; spostate 63,6-75,6% | ottenuto: esame 98.3-98.9%; spostate 63.6-75.6%
+E5.B la CNN batte la semplice a ogni seme? | manuale: si' | ottenuto: True | per seme (mlp esame, cnn esame): (96.4, 98.9), (97.5, 98.9), (97.2, 98.3), (97.5, 98.6), (97.2, 98.6)
+E6.1 dopo 'sul' | manuale: Counter({'divano': 1, 'tappeto': 1, 'letto': 1}) | ottenuto: Counter({'divano': 1, 'tappeto': 1, 'letto': 1})
+6.2 somma delle probabilita' a T=0.5 | manuale: 100% | ottenuto: 100.0000000000%
+6.2 somma delle probabilita' a T=1.0 | manuale: 100% | ottenuto: 100.0000000000%
+6.2 somma delle probabilita' a T=2.0 | manuale: 100% | ottenuto: 100.0000000000%
+E6.5 fiume = [1,0,0] | manuale: la 14,4% banca 45,6% del 14,4% fiume 25,6%; vettore [0.71, 0.46, 0.29] | ottenuto: la 14.4% banca 45.6% del 14.4% fiume 25.6%; vettore [0.71, 0.46, 0.29]
+6.4 / E6.4 8 bit: foto giuste su 360 | manuale: 350 giuste (97,2%) | ottenuto: 350 giuste (97.2%)
+6.4 / E6.4 6 bit: foto giuste su 360 | manuale: 351 giuste (97,5%) | ottenuto: 351 giuste (97.5%)
+6.4 / E6.4 2 bit: foto giuste su 360 | manuale: 53,1% (191 giuste) | ottenuto: 190 giuste (52.8%)
+E6.A potatura 40% + 8 bit | manuale: 97,8% | ottenuto: 97.8%
+E6.A potatura 40% + 4 bit | manuale: 96,9% | ottenuto: 96.9%
+E6.A potatura 60% + 8 bit | manuale: 90,6% | ottenuto: 90.6%
+E6.A potatura 60% + 4 bit | manuale: 90,3% | ottenuto: 90.3%
+7.1 verifica: cliente (1.4, 12) | manuale: approvato (class 1) | ottenuto: class 1
+E7.A cv=5 albero | manuale: 91,7% +- 1,6 | ottenuto: 91.7% +- 1.6 (ddof=0) / 1.8 (ddof=1)
+E7.A cv=5 random forest | manuale: 96,3% +- 2,2 | ottenuto: 96.3% +- 2.2 (ddof=0) / 2.4 (ddof=1)
+E7.A cv=5 gradient boosting | manuale: 96,3% +- 2,1 | ottenuto: 96.3% +- 2.1 (ddof=0) / 2.4 (ddof=1)
+7.3 verifica: KMeans senza riscalare | manuale: i gruppi possono venire sbagliati | ottenuto: dimensioni dei gruppi [30, 30, 30]; eta' medie [22, 44, 70]
+8.1 verifica a mano | manuale: 180.75 x 250.000 = 45.187.500 | ottenuto: 45,187,500.00
+EF.4 DIM_GRUPPO 16 | manuale: studio 100,0%, esame 96,7% | ottenuto: studio 100.0%, esame 96.7%
+EF.4 DIM_GRUPPO 64 | manuale: studio 99,9%, esame 96,9% | ottenuto: studio 99.9%, esame 96.9%
+EF.4 DIM_GRUPPO 256 | manuale: studio 99,2%, esame 96,7% | ottenuto: studio 99.2%, esame 96.7%
+F.3 riquadro agentico (tracemalloc) | manuale: file circa 71 MB; somma 502,443,960.12; picco circa 120 MB contro circa 4,8 MB | ottenuto: file 71 MB; somme 502,443,960.12 e 502,443,960.12; picco 120 MB contro 4.8 MB (rapporto 25x)
+E8.A somma su 2 milioni di righe | manuale: 201.052.508,00 (dati non specificati nel testo) | ottenuto: con uniform(1,200) e default_rng(0): 201,052,508.00
+
+FINE 60 voci

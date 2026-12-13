@@ -1,0 +1,9 @@
+1. forma (righe, colonne): (3, 4) | le prime due righe: [[5, 8, 2, 0], [7, 3, 0, 0]]
+2. una fetta: tutte le righe, solo le prime 3 colonne: [[5, 8, 2], [7, 3, 0], [9, 4, 6]]
+3. maschera «qui non c'è riempimento»: [[1, 1, 1, 0], [1, 1, 0, 0], [1, 1, 1, 1]]
+   pezzi veri per frase: [3, 2, 4]
+4. scegliere con la maschera, X[vere]: [5, 8, 2, 7, 3, 9, 4, 6, 1]
+5. nascondere a caso, con il seme 123 (99 = buco): [[99, 8, 99, 0], [99, 3, 0, 0], [99, 4, 99, 1]]
+   le risposte da indovinare, X[nascosti]: [5, 2, 7, 9, 6]
+6. un modello usato senza calcolare le frecce: forma dell'uscita (3, 2)
+   sta imparando? True | dopo m.eval(): False

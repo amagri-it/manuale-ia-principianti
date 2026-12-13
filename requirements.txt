@@ -1,0 +1,20 @@
+# Le librerie del manuale. Si installano con:  pip install -r requirements.txt   (Appendice G del manuale)
+# Senza numeri di versione: pip sceglie le più recenti adatte al tuo Python. Serve Python 3.12 o successivo.
+# Le versioni esatte con cui sono stati prodotti gli output del manuale sono in requirements-provati.txt.
+
+# Capitoli 0-9
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+torch
+jupyterlab
+
+# Appendice F e livelli intermedio e avanzato
+requests
+openpyxl
+scipy
+transformers
+tokenizers
+peft

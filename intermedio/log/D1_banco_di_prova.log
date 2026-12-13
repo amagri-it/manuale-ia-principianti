@@ -1,0 +1,13 @@
+1) Recupero con TF-IDF standard, difficoltà 1, semi di rapporto 5-9 (media ± deviazione tra semi)
+  L lessicali         esatta 0.74 ± 0.15   tutti nei primi 3: 0.97   MRR 0.85
+  P riformulate       esatta 0.77 ± 0.08   tutti nei primi 3: 0.99   MRR 0.87
+  M confronto         esatta 0.44 ± 0.21   tutti nei primi 3: 0.77   MRR 0.87
+  V versione vigente  esatta 0.10 ± 0.06   tutti nei primi 3: 0.42   MRR 0.35
+
+2) Due riferimenti da battere: il caso e la sola forma (documento più corto)
+  L esatta a caso 0.010    L esatta con il solo documento più corto 0.000
+
+3) La trappola della scelta: provo 6 varianti di TF-IDF e riferisco la migliore
+  variante scelta sui semi 0-4: 'sublinear_tf'  -> sui semi 5-9 fa 0.750
+  variante migliore guardando i semi 5-9: 'max_df=0.5' -> 0.770  (stima gonfiata dalla scelta)
+  media delle 6 varianti sui semi 5-9: 0.720

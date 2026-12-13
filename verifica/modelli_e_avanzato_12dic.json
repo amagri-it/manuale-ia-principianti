@@ -1,0 +1,101 @@
+[
+ {
+  "nome": "I6a_token_temperatura",
+  "rc": 0,
+  "secondi": 7.8,
+  "righe_stderr": 7,
+  "identico_byte": false,
+  "identico_salvo_tempi": true,
+  "righe_autore": 33,
+  "righe_diverse": 0,
+  "esecuzione": "smollm"
+ },
+ {
+  "nome": "I6d_base_contro_instruct",
+  "rc": 0,
+  "secondi": 108.6,
+  "righe_stderr": 9,
+  "identico_byte": false,
+  "identico_salvo_tempi": true,
+  "righe_autore": 21,
+  "righe_diverse": 0,
+  "esecuzione": "smollm"
+ },
+ {
+  "nome": "I6e_perche_vuoto",
+  "rc": 0,
+  "secondi": 61.7,
+  "righe_stderr": 4,
+  "identico_byte": true,
+  "identico_salvo_tempi": true,
+  "righe_autore": 13,
+  "righe_diverse": 0,
+  "esecuzione": "smollm"
+ },
+ {
+  "nome": "A6_mini_bert_da_zero",
+  "rc": 0,
+  "secondi": 311.9,
+  "righe_stderr": 2,
+  "identico_byte": false,
+  "identico_salvo_tempi": false,
+  "righe_autore": 25,
+  "righe_diverse": 6,
+  "esecuzione": "avanzato_s0"
+ },
+ {
+  "nome": "A6_mini_bert_da_zero_seme1",
+  "rc": 0,
+  "secondi": 312.3,
+  "righe_stderr": 0,
+  "identico_byte": false,
+  "identico_salvo_tempi": false,
+  "righe_autore": 24,
+  "righe_diverse": 6,
+  "esecuzione": "avanzato_s1"
+ },
+ {
+  "nome": "A6_mini_bert_da_zero_seme2",
+  "rc": 0,
+  "secondi": 319.4,
+  "righe_stderr": 0,
+  "identico_byte": false,
+  "identico_salvo_tempi": false,
+  "righe_autore": 24,
+  "righe_diverse": 6,
+  "esecuzione": "avanzato_s2"
+ },
+ {
+  "nome": "A6b_esplora_modello",
+  "rc": 0,
+  "secondi": 3.6,
+  "righe_stderr": 2,
+  "identico_byte": true,
+  "identico_salvo_tempi": true,
+  "righe_autore": 25,
+  "righe_diverse": 0,
+  "esecuzione": "avanzato_bc"
+ },
+ {
+  "nome": "A6c_mini_bert_cerca",
+  "rc": 0,
+  "secondi": 23.8,
+  "righe_stderr": 2,
+  "identico_byte": true,
+  "identico_salvo_tempi": true,
+  "righe_autore": 14,
+  "righe_diverse": 0,
+  "esecuzione": "avanzato_bc"
+ },
+ {
+  "nome": "A6d_potatura_quantizzazione",
+  "rc": 0,
+  "secondi": 254.3,
+  "righe_stderr": 110,
+  "identico_byte": false,
+  "identico_salvo_tempi": true,
+  "righe_autore": 34,
+  "righe_diverse": 0,
+  "esecuzione": "avanzato_d"
+ }
+]

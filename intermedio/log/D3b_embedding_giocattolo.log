@@ -1,0 +1,23 @@
+Ogni parola è un punto (cibo/bevande, movimento/tempo):
+  caffè       (0.9, 0.0)
+  espresso    (0.9, 0.0)
+  verdure     (0.8, 0.1)
+  ortofrutta  (0.8, 0.1)
+  consegna    (0.1, 0.8)
+  porta       (0.1, 0.7)
+  martedì     (0.0, 0.6)
+  apre        (0.1, 0.6)
+  bar         (0.5, 0.5)
+  otto        (0.0, 0.5)
+  costa       (0.2, 0.2)
+  euro        (0.2, 0.1)
+
+Domanda: «chi porta verdure»
+  per parole (TF-IDF)        : 0.00 | 0.00 | 0.00
+  per significato (giocattolo): 0.95 | 0.88 | 0.83
+
+Domanda: «quanto costa il caffè»
+  per parole (TF-IDF)        : 0.12 | 0.11 | 0.66
+  per significato (giocattolo): 0.66 | 0.51 | 1.00
+
+Ordine dei documenti:  ortofrutta consegna il martedì | il bar apre alle otto | il caffè espresso costa un euro

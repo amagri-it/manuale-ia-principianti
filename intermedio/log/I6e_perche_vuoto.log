@@ -1,0 +1,13 @@
+segno di fine del tokenizzatore: <|im_end|> (id 2) | nella configurazione di generazione: id 2
+
+### testo così com'è
+   primo token: '<|im_end|>' 81.98% | 'Ċ' 11.53% | 'Ġ(' 0.73%
+   probabilità del segno di fine come primo token: 81.98%
+   token generati: 1 | primi 8 (id): [2]
+   testo senza i segni speciali: ''
+
+### nel suo modulo
+   primo token: 'The' 42.91% | 'While' 17.76% | 'What' 14.24%
+   probabilità del segno di fine come primo token: 0.00%
+   token generati: 40 | primi 8 (id): [504, 3575, 282, 4649, 314, 7042, 28, 527]
+   testo senza i segni speciali: 'The capital of France is Paris, which is the largest city in France an'

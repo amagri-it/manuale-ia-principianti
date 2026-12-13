@@ -1,0 +1,17 @@
+Studio: 1437 foto | con aumento: 4311 foto
+
+esame con spostamento | rete normale | rete con aumento
+                   -2 px |       20.83% |           70.00%
+                   -1 px |       61.39% |           98.33%
+                    0 px |       98.89% |           98.06%
+                    1 px |       63.61% |           98.06%
+                    2 px |       20.28% |           77.78%
+
+Errori più frequenti della rete normale (foto spostate di 1 pixel): vera -> prevista
+  0 -> 6: 22 volte
+  8 -> 7: 9 volte
+  8 -> 1: 9 volte
+  4 -> 7: 8 volte
+  4 -> 6: 8 volte
+Errore per cifra (%): 0:97 1:18 2:33 3:29 4:37 5:40 6:17 7:3 8:60 9:30
+Tempo totale 5.1 s

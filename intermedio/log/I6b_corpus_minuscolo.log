@@ -1,0 +1,15 @@
+36 parole, 16 diverse, 35 coppie (parola -> parola seguente)
+errore atteso a caso (ln 16) = 2.773
+epoca   0 | errore 2.893 | dopo 'il': gatto 15%, latte 14%, divano 10%
+epoca  10 | errore 1.043 | dopo 'il': cane 49%, gatto 26%, pesce 9%
+epoca  50 | errore 0.595 | dopo 'il': gatto 37%, cane 36%, pesce 13%
+epoca 100 | errore 0.595 | dopo 'il': cane 38%, gatto 38%, pesce 13%
+epoca 300 | errore 0.594 | dopo 'il': gatto 37%, cane 37%, pesce 12%
+
+Dopo 'gatto' (nel testo: dorme, mangia, beve ciascuna 1 volta):
+   beve      33.3%
+   dorme     33.3%
+   mangia    33.3%
+   .          0.0%
+Minimo teorico dell'errore su questo testo (contando le coppie): 0.594
+Manopole: 272 | tempo 1.4 s

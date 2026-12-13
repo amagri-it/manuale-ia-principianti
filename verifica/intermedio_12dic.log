@@ -1,0 +1,17 @@
+{"nome": "F0_inerzia", "rc": 0, "secondi": 0.2, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 7, "righe_diverse": 0}
+{"nome": "D0_confrontare_testi", "rc": 0, "secondi": 1.7, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 22, "righe_diverse": 0}
+{"nome": "D0b_il_logaritmo", "rc": 0, "secondi": 0.0, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 16, "righe_diverse": 0}
+{"nome": "D1_banco_di_prova", "rc": 0, "secondi": 4.1, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 13, "righe_diverse": 0}
+{"nome": "D2_non_lo_so", "rc": 0, "secondi": 1.5, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 11, "righe_diverse": 0}
+{"nome": "D3_vettori_densi", "rc": 0, "secondi": 18.5, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 24, "righe_diverse": 0}
+{"nome": "D3b_embedding_giocattolo", "rc": 0, "secondi": 1.0, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 23, "righe_diverse": 0}
+{"nome": "D4_riordino_appreso", "rc": 0, "secondi": 108.2, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 14, "righe_diverse": 0}
+{"nome": "D5_indice_in_grande", "rc": 0, "secondi": 11.1, "righe_stderr": 0, "identico_byte": false, "identico_salvo_tempi": true, "righe_autore": 6, "righe_diverse": 0}
+{"nome": "D6_agente_documenti", "rc": 0, "secondi": 6.7, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 17, "righe_diverse": 0}
+{"nome": "F6_confusione_e_aumento", "rc": 0, "secondi": 189.0, "righe_stderr": 0, "identico_byte": false, "identico_salvo_tempi": true, "righe_autore": 17, "righe_diverse": 0}
+{"nome": "I6b_corpus_minuscolo", "rc": 0, "secondi": 2.1, "righe_stderr": 0, "identico_byte": false, "identico_salvo_tempi": true, "righe_autore": 15, "righe_diverse": 0}
+{"nome": "I6f_mini_tokenizzatore", "rc": 0, "secondi": 0.0, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 34, "righe_diverse": 0}
+{"nome": "I9_limiti_agente", "rc": 0, "secondi": 0.1, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 24, "righe_diverse": 0}
+{"nome": "D7b_segui_il_rimando", "rc": 0, "secondi": 5.9, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 9, "righe_diverse": 0}
+{"nome": "D11_bm25", "rc": 0, "secondi": 6.3, "righe_stderr": 0, "identico_byte": true, "identico_salvo_tempi": true, "righe_autore": 20, "righe_diverse": 0}
+FINE

@@ -1,0 +1,34 @@
+file ISTAT sha256 7e1da965f6ff6b2b; frasi di studio 10418, frasi d'esame 1839
+modello di partenza (A.6, seme 0): esame primo 0.291, primi 5 0.441; file 3.25 MB
+
+A) dove stanno le manopole (la tabella dei vettori è condivisa con l'uscita e contata una volta)
+  vettori dei pezzi di parola (tabella)        384000   47.5%
+  rete interna (2 strati)                      263936   32.6%
+  attenzione (2 strati)                        132608   16.4%
+  testa che indovina la parola                  19768    2.4%
+  posizioni e normalizzazione d'ingresso         8704    1.1%
+  totale                                       809016
+
+B) potatura senza riaddestrare: si azzera la quota indicata delle manopole più piccole (primo posto sull'esame / primi 5)
+  quota azzerata              0%           20%           40%           60%           80%           90%           95%
+  solo i 2 strati    0.291/0.441   0.291/0.441   0.292/0.440   0.289/0.436   0.251/0.399   0.167/0.317   0.111/0.243
+  solo la tabella    0.291/0.441   0.291/0.441   0.287/0.435   0.272/0.417   0.243/0.380   0.193/0.310   0.144/0.222
+  tutte le matrici   0.291/0.441   0.290/0.440   0.282/0.436   0.260/0.409   0.123/0.264   0.065/0.222   0.040/0.121
+
+C) quantizzazione simulata (ogni matrice è arrotondata a 2^bit - 1 valori simmetrici attorno allo zero, poi usata come numero normale; nessun risparmio di memoria)
+  bit                          8             6             4             3             2
+  solo i 2 strati    0.291/0.441   0.291/0.442   0.293/0.439   0.289/0.437   0.095/0.221
+  tutte le matrici   0.292/0.441   0.291/0.441   0.284/0.434   0.258/0.405   0.001/0.008
+
+   quantizzazione vera: i livelli lineari di PyTorch scritti con numeri interi a 8 bit (le tabelle di vettori restano a 32 bit)
+  esame primo 0.291, primi 5 0.442; file 2.42 MB (prima 3.25 MB)
+
+D) riaddestrare dopo il taglio: 3 giri sul testo di studio, con le manopole azzerate tenute a zero
+  controllo: senza tagliare        3 giri in più con lo stesso passo: 0.316/0.469 (57 s)
+  2 strati, 80% azzerato           subito dopo il taglio 0.251/0.399; dopo 3 giri 0.307/0.463 (56 s); manopole a zero 38.9%
+  tutte le matrici, 80% azzerato   subito dopo il taglio 0.123/0.264; dopo 3 giri 0.265/0.415 (57 s); manopole a zero 79.3%
+
+E) dimensioni. Con l'80% delle matrici azzerato il file resta di 3.25 MB (prima 3.25 MB): gli zeri occupano posto come gli altri numeri.
+   Manopole diverse da zero: 167583 su 809016. Scrivere solo quelle, con il loro indice a 4 byte, servirebbe circa 1.34 MB (stima per calcolo: 4 byte il valore + 4 byte l'indice).
+
+tempo totale 279 s

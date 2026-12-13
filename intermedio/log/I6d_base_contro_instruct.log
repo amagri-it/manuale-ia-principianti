@@ -1,0 +1,21 @@
+Revisione di base (commit): 1d461723eec654e65efdc40cf49301c89c0c92f4
+Revisione di instruct (commit): b5f4b394abe60fe0e4d666139e57bfce520302a9
+Tipo dei numeri dei modelli: {'base': 'torch.float32', 'instruct': 'torch.float32'}
+{'base': '135 milioni di manopole', 'instruct': '135 milioni di manopole'}
+
+### What is the capital of France?
+  base, testo così com'è      :  ⏎ Paris, the capital and largest city of France, is the seat of the French government and the capital of the department of Paris. It is also the largest city in the world by area. ⏎ 
+  instruct, testo così com'è  : 
+  instruct, nel suo modulo    : The capital of France is Paris, which is the largest city in France and the second-largest city in the world. It is located in the north-central region of France, on the Seine
+
+### Write one sentence about the sea.
+  base, testo così com'è      :  ⏎ - Write a paragraph about the ocean. ⏎ - Write a paragraph about the ocean. ⏎ - Write a paragraph about the ocean. ⏎ - Write a paragraph about the ocean. ⏎ - Write a
+  instruct, testo così com'è  :  ⏎  ⏎ **Step 2: Brainstorm Ideas** ⏎  ⏎ * Brainstorm ideas for the sea, considering the following: ⏎ 	+ What kind of sea do you want to explore? (e.g
+  instruct, nel suo modulo    : The sea is a vast and mysterious body of water that covers about 70% of our planet. It is a vast and diverse ecosystem that is home to a vast array of marine life, from
+
+### Translate 'good morning' into Italian.
+  base, testo così com'è      :  ⏎  ⏎ * "Good morning" is a common greeting in many countries, including Italy. ⏎ * "Good morning" is a way to start a day or a conversation. ⏎ * "Good morning
+  instruct, testo così com'è  :  ⏎  ⏎ **Italian Translation:** ⏎  ⏎ **Good morning** ⏎  ⏎ **Italian Translation:** ⏎  ⏎ **Good morning** ⏎  ⏎ **Italian Translation:** ⏎  ⏎ **Good morning** ⏎  ⏎ **Italian
+  instruct, nel suo modulo    : What a delightful task! ⏎  ⏎ Italian is a beautiful language with a rich history and a unique pronunciation. Here's a translation of the Italian word "good morning" into Italian: ⏎  ⏎ **Good
+
+Tempo totale 27.4 s

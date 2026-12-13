@@ -1,0 +1,6 @@
+Medie sui semi 5-9. Ogni riga è un corpus più grande; le domande restano al massimo 20 per tipo.
+sedi | documenti | vocabolario | L esatta | P esatta | V esatta | ms/domanda sparso | ms/domanda denso | MB sparsa | MB densa
+   8 |        84 |         967 | 0.74     | 0.77     | 0.10     |   0.005           |   0.006          |    0.05   |     0.7
+  40 |       377 |        1932 | 0.69     | 0.73     | 0.24     |   0.010           |   0.031          |    0.21   |     5.8
+ 120 |      1140 |        3775 | 0.67     | 0.82     | 0.17     |   0.030           |   0.146          |    0.62   |    34.4
+ 250 |      2370 |        6023 | 0.56     | 0.71     | 0.29     |   0.069           |   0.568          |    1.29   |   114.2

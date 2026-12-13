@@ -1,0 +1,24 @@
+Esatta delle domande riformulate (P), media su difficoltà 2 e 3, semi 0-4 (calibrazione)
+  k=10 peso denso=0.0: 0.274
+  k=10 peso denso=0.3: 0.233
+  k=10 peso denso=0.5: 0.177
+  k=10 peso denso=1.0: 0.061
+  k=20 peso denso=0.0: 0.274
+  k=20 peso denso=0.3: 0.233
+  k=20 peso denso=0.5: 0.197
+  k=20 peso denso=1.0: 0.132
+  k=40 peso denso=0.0: 0.274
+  k=40 peso denso=0.3: 0.249
+  k=40 peso denso=0.5: 0.229
+  k=40 peso denso=1.0: 0.204
+
+scelta sui semi 0-4: k=40, peso del denso=0.3
+
+Semi 5-9, esatta per tipo: lessicale puro / denso puro / miscela scelta
+  difficoltà 1: L 0.74/0.78/0.74   P 0.77/0.81/0.80   M 0.44/0.39/0.44   V 0.10/0.03/0.07
+  difficoltà 2: L 0.54/0.53/0.57   P 0.50/0.33/0.47   M 0.26/0.19/0.22   V 0.10/0.17/0.12
+  difficoltà 3: L 0.34/0.40/0.43   P 0.05/0.04/0.07   M 0.11/0.06/0.11   V 0.03/0.03/0.05
+
+P esatta sui semi 5-9 con la riduzione addestrata su 2.850 documenti (k=40): denso puro / miscela 0,3
+  difficoltà 2: 0.04 / 0.29
+  difficoltà 3: 0.00 / 0.08

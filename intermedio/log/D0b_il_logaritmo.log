@@ -1,0 +1,16 @@
+numero   zeri (math.log10)   logaritmo naturale (math.log)
+     1                 0.0                           0.00
+    10                 1.0                           2.30
+   100                 2.0                           4.61
+  1000                 3.0                           6.91
+ 10000                 4.0                           9.21
+
+TF-IDF: 1000 frasi, il peso di una parola è log(1000 / frasi in cui compare)
+  la parola compare in    1 frasi: peso 6.91
+  la parola compare in   10 frasi: peso 4.61
+  la parola compare in  100 frasi: peso 2.30
+  la parola compare in 1000 frasi: peso 0.00
+
+Frodi (Capitolo 4): nel punteggio entra 1,1 * log(importo)
+  importo    100 euro: contributo 5.07
+  importo  10000 euro: contributo 10.13

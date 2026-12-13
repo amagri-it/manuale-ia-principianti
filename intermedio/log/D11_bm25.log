@@ -1,0 +1,20 @@
+file ISTAT sha256 7e1da965f6ff6b2b; 3257 documenti; 150 domande; hash del campione 8dfe231d3c2a
+
+Cercare il codice giusto (risposta = codice a cui rimanda la nota), 150 domande di esclusione
+  TF-IDF: esatta 0.03, top-3 0.19, MRR 0.16
+  BM25  : esatta 0.11, top-3 0.28, MRR 0.24
+
+Il documento che CONTIENE la nota di esclusione (l'«esca», dove sta scritto il rimando) è tra i primi k?
+  TF-IDF: k=1: 0.29, k=3: 0.51, k=5: 0.60, k=10: 0.79
+  BM25  : k=1: 0.34, k=3: 0.61, k=5: 0.73, k=10: 0.84
+
+Risposte esatte su 150: TF-IDF 5, BM25 17
+Domande in cui i due metodi differiscono: giusta solo BM25 12, giusta solo TF-IDF 0 (entrambe giuste 5, entrambe sbagliate 133)
+  test esatto dei segni (due code) su queste 12 domande: p = 0.0005
+
+Sensibilità (calcolata dopo, NON usata per scegliere): risposte esatte di BM25 su 150, al variare delle due manopole
+        b=0.0  b=0.4  b=0.75 b=1.0  
+  k1=0.6 0.067  0.120  0.133  0.100  
+  k1=1.2 0.067  0.133  0.107  0.087  
+  k1=1.5 0.060  0.140  0.113  0.087  
+  k1=2.0 0.060  0.140  0.113  0.067  

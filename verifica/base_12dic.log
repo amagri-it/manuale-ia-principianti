@@ -1,0 +1,42 @@
+00_prima_di_cominciare__b01 | Prova 0.1: il Python che serve | rc 0 | 0.0s | IDENTICO
+00_prima_di_cominciare__b02 | Prova 0.1: il Python che serve | rc 1 | 0.0s | diverse 0
+01_la_mappa__b01 | Prova 1.1: una regola scritta a mano | rc 0 | 0.0s | IDENTICO
+02_imparare_e_girare_manopole__b01 | Prova 2.1: la manopola che trova il 2 | rc 0 | 0.0s | IDENTICO
+02_imparare_e_girare_manopole__b02 | Prova 2.2: confronto tra passi | rc 0 | 0.0s | IDENTICO
+03_prevedere_un_numero__b01 | Prova 3.1: due manopole che imparano il prezzo del | rc 0 | 0.0s | IDENTICO
+03_prevedere_un_numero__b02 | Prova 3.2: la regola nascosta viene ritrovata | rc 0 | 1.5s | IDENTICO
+03_prevedere_un_numero__b03 | Prova 3.3: lo studente che impara a memoria | rc 0 | 1.1s | IDENTICO
+04_il_neurone_e_la_rete__b01 | Prova 4.1: il calcolo di un neurone | rc 0 | 0.0s | senza atteso
+04_il_neurone_e_la_rete__b02 | Prova 4.2: vedere la sigmoide | rc 0 | 0.0s | IDENTICO
+04_il_neurone_e_la_rete__b03 | Prova 4.3: la banca che impara | rc 0 | 1.0s | IDENTICO
+04_il_neurone_e_la_rete__b04 | Prova 4.4: la ReLU e uno strato nascosto fatti a m | rc 0 | 0.0s | IDENTICO
+04_il_neurone_e_la_rete__b05 | Prova 4.5: finestre e curve | rc 0 | 1.1s | diverse 1
+04_il_neurone_e_la_rete__b06 | Prova 4.6: la manopola che trova il 2, con PyTorch | rc 0 | 1.1s | IDENTICO
+04_il_neurone_e_la_rete__b07 | Prova 4.7: frodi rare, accuratezza ingannevole | rc 0 | 1.0s | IDENTICO
+05_riconoscere_immagini__b01 | Prova 5.1: riconoscere 1.797 cifre scritte a mano | rc 0 | 1.6s | diverse 8
+05_riconoscere_immagini__b02 | Prova 5.2: una rete convoluzionale contro la rete  | rc 0 | 4.5s | IDENTICO
+06_come_funziona_un_llm__b01 | Prova 6.1: il pappagallo statistico | rc 0 | 0.0s | IDENTICO
+06_come_funziona_un_llm__b02 | Prova 6.2: la softmax con temperatura | rc 0 | 0.0s | IDENTICO
+06_come_funziona_un_llm__b03 | Prova 6.3: l'attenzione, calcolata a mano | rc 0 | 0.1s | IDENTICO
+06_come_funziona_un_llm__b04 | Prova 6.4: tagliare e arrotondare la rete delle ci | rc 0 | 1.8s | diverse 1
+07_il_machine_learning_classico__b01 | Prova 7.1: far spiegare alla macchina le regole di | rc 0 | 1.1s | IDENTICO
+07_il_machine_learning_classico__b02 | Prova 7.2: albero, foresta e boosting a confronto | rc 0 | 1.8s | IDENTICO
+07_il_machine_learning_classico__b03 | Prova 7.3: scoprire le "tribù" di clienti | rc 0 | 1.3s | IDENTICO
+08_i_big_data__b01 | Prova 8.1: un milione di righe a piccoli morsi | rc 0 | 1.1s | IDENTICO
+08_i_big_data__b02 | Prova 8.2: CSV contro Parquet | rc 0 | 1.4s | diverse 2
+08_i_big_data__b03 | Prova 8.3: MapReduce a mano (conteggio parole) | rc 0 | 0.0s | IDENTICO
+09_modello_e_agente__b01 | Prova 9.3: il ciclo dell'agente | rc 0 | 0.0s | IDENTICO
+A_soluzioni__b01 | E0.1 | rc 0 | 0.0s | senza atteso
+A_soluzioni__b02 | E0.2 | rc 0 | 0.0s | senza atteso
+A_soluzioni__b03 | E4.1 | rc 0 | 0.0s | senza atteso
+F_progetto_finale__b01 | Prova F.1: la rete delle cifre in PyTorch, con min | rc 0 | 3.6s | IDENTICO
+F_progetto_finale__b02 | Prova F.2: MapReduce su più processi | rc 0 | 0.8s | diverse 1
+F_progetto_finale__b03 | Prova F.3: quanta memoria usa il chunking? | rc 0 | 6.3s | diverse 3
+F_progetto_finale__b04 | Prova F.4: l'identikit di un processo | rc 0 | 0.0s | diverse 6
+F_progetto_finale__b05 | Prova F.5: un agente al lavoro (dati da internet e | rc 0 | 0.9s | senza atteso
+F_progetto_finale__b06 | Prova F.6: come "vede" il testo il modello (token) | rc 0 | 3.7s | IDENTICO
+F_progetto_finale__b07 | Prova F.7: il fine-tuning con LoRA | rc 0 | 373.2s | senza atteso
+F_progetto_finale__b08 DIPENDE da F.7 (eseguito a parte)
+F_progetto_finale__b09 DIPENDE da F.7 (eseguito a parte)
+F_progetto_finale__b10 DIPENDE da F.7 (eseguito a parte)
+FINE 41 blocchi

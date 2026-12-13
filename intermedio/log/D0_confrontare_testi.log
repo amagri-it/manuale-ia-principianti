@@ -1,0 +1,22 @@
+PASSO 1 - parole in comune (ogni parola vale 1)
+  3  ['caffè', 'costa', 'il']  <- il caffè costa due euro
+  0  []  <- la sala apre alle otto
+  3  ['caffè', 'costa', 'il']  <- il caffè espresso costa un euro e cinquanta
+  1  ['il']  <- il bar chiude alle venti
+
+PASSO 2 - le parole rare pesano di più
+  «quanto» compare in 0 frasi su 4: peso 0.00
+  «costa» compare in 2 frasi su 4: peso 0.69
+  «il» compare in 3 frasi su 4: peso 0.29
+  «caffè» compare in 2 frasi su 4: peso 0.69
+  punteggio = somma dei pesi delle parole della domanda presenti nella frase
+  1.67  <- il caffè costa due euro
+  0.00  <- la sala apre alle otto
+  1.67  <- il caffè espresso costa un euro e cinquanta
+  0.29  <- il bar chiude alle venti
+
+PASSO 3 - la libreria (TF-IDF e coseno)
+  0.71  <- il caffè costa due euro
+  0.56  <- il caffè espresso costa un euro e cinquanta
+  0.16  <- il bar chiude alle venti
+  0.00  <- la sala apre alle otto

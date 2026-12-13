@@ -1,0 +1,35 @@
+1. Più valori in una riga sola
+   minimo e massimo: 18 30
+2. Un ciclo for scritto in una riga (comprensione di lista)
+   voti alti: [28, 30, 25] | voti raddoppiati: [56, 60, 36, 50]
+3. Il dizionario: una rubrica che da un nome dà un valore
+   registro: {'Anna': 28, 'Luca': 30, 'Sara': 18, 'Ugo': 25}
+   il voto di Sara: 18
+   il voto di Zoe, che non c'è (allora vale 0): 0
+4. L'insieme (set): valori senza doppioni, da confrontare
+   parole in comune: ['caffè', 'costa', 'il']
+5. lambda: una funzione piccola, scritta dove serve
+   doppio(21): 42
+   chi ha il voto più alto: Luca
+   in ordine di voto: [('Luca', 30), ('Anna', 28), ('Ugo', 25), ('Sara', 18)]
+6. enumerate numera; next prende il primo che va bene
+   1. Anna
+   2. Luca
+   3. Sara
+   4. Ugo
+   il primo sotto 20: Sara
+   il primo sopra 30: None
+7. I numeri dentro le stringhe, con il formato
+   due decimali 25.25 | uno 25.2 | in colonna [   28] | quota 75%
+8. numpy: una tabella di numeri
+   prima colonna: [28 30 18 25] | ultima riga: [25  9]
+   media di ogni colonna: [25.25  6.5 ]
+   voti di chi ha almeno 5 presenze: [28 30 25]
+   @ moltiplica e somma, come un neurone: 140
+9. try: provare una cosa che può fallire, senza fermare il programma
+   numero letto: 42
+   «quarantadue» non è un numero: vado avanti lo stesso
+10. class: uno stampo che tiene insieme dei dati e le funzioni che li usano
+   1: uno | 2: due
+11. sys.argv: le parole scritte dopo il nome del programma
+   opzioni ricevute: []

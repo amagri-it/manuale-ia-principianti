@@ -1,0 +1,25 @@
+== 1. Parole vicine nello spazio degli embedding (coseno, solo parole intere) ==
+fabbricazione   -> ['produzione', 'coltivazione', 'fusione', 'installazione', 'raccolta', 'gestione']
+commercio       -> ['aste', 'asta', 'noleggio', 'trasporto', 'credito', 'produzione']
+servizi         -> ['attività', 'gestione', 'fornitura', 'vendita', 'progettazione', 'lavori']
+animali         -> ['persone', 'imbarcazioni', 'merci', 'sale', 'personale', 'pavimenti']
+legno           -> ['metallo', 'gomma', 'ceramica', 'plastica', 'acciaio', 'calcestruzzo']
+ospedale: non nel vocabolario
+trasporto       -> ['estrazione', 'noleggio', 'trattamento', 'edizione', 'controllo', 'commercio']
+coltivazione    -> ['fabbricazione', 'produzione', 'raccolta', 'fusione', 'corsi', 'installazione']
+vendita         -> ['fornitura', 'organizzazione', 'raccolta', 'gestione', 'corsi', 'sepoltura']
+metalli         -> ['legno', 'vetro', 'tessuti', 'gomma', 'materie', 'rifiuti']
+
+== 2. Frasi scritte a mano (NON dal corpus), una parola nascosta ==
+Fabbricazione di prodotti in [MASK] e sughero
+   -> ['legno', 'gomma', 'ceramica', 'metallo', 'plastica']
+Commercio all'ingrosso di [MASK] vivi
+   -> ['prodotti', 'articoli', 'mobili', 'supporti', 'metalli']
+Coltivazione di [MASK] e ortaggi
+   -> ['scope', 'batterie', 'torba', 'sedie', 'getti']
+Servizi di [MASK] per la persona
+   -> ['alloggio', 'agenti', 'consulenza', 'sicurezza', 'supporto']
+Attività di [MASK] di edifici
+   -> ['progettazione', 'alloggio', 'servizi', 'agenzie', 'studi']
+Trasporto di merci su [MASK]
+   -> ['.', ';', ':', 'cfr', 'mano']

@@ -1,0 +1,72 @@
+AMBIENTE PULITO, 13 dicembre 2026. Linux, Python 3.13.18, 2 processori, 8 GB, senza scheda grafica.
+Librerie installate con: pip install -r requirements.txt (versioni del giorno)
+jupyterlab                4.6.7
+matplotlib                3.11.2
+numpy                     2.5.5
+openpyxl                  3.1.5
+pandas                    3.1.2
+peft                      0.22.0
+pyarrow                   26.0.1
+requests                  2.34.2
+scikit-learn              1.10.0
+scipy                     1.18.1
+tokenizers                0.23.3
+torch                     2.15.0+cpu
+transformers              5.27.1
+
+== LIVELLO BASE: ogni blocco python con un output atteso sotto, eseguito e confrontato riga per riga
+   (- = riga scritta nel manuale, + = riga ottenuta)
+--- riga 938: import numpy as np
+    @@ -5 +5 @@
+    -8 neuroni nascosti -> errore medio sull'esame: 0.00266
+    +8 neuroni nascosti -> errore medio sull'esame: 0.00267
+--- riga 1233: from sklearn.datasets import load_digits
+    @@ -16 +16,5 @@
+    -...
+    +cifra 1: 0.0%
+    +cifra 2: 0.0%
+    +cifra 3: 0.0%
+    +cifra 4: 0.0%
+    +cifra 5: 0.0%
+    @@ -18 +22,3 @@
+    -...
+    +cifra 7: 0.0%
+    +cifra 8: 0.1%
+    +cifra 9: 0.0%
+--- riga 1702: import numpy as np
+    @@ -18 +18 @@
+    -2 bit | memoria 602 byte | accuratezza esame: 53.1%
+    +2 bit | memoria 602 byte | accuratezza esame: 52.8%
+--- riga 2119: import os
+    @@ -1,2 +1,2 @@
+    -CSV: 14.0 MB | lettura di 1 colonna: 118.2 ms
+    -Parquet: 3.7 MB | lettura di 1 colonna: 8.1 ms
+    +CSV: 14.0 MB | lettura di 1 colonna: 28.1 ms
+    +Parquet: 3.7 MB | lettura di 1 colonna: 5.2 ms
+--- riga 2677: from collections import defaultdict
+    @@ -2 +2 @@
+    -Tempo: 1.76 secondi
+    +Tempo: 0.61 secondi
+--- riga 2725: import os
+    @@ -2,3 +2,3 @@
+    -Processo che importa solo pandas: 115 MB (memoria di partenza)
+    -Tutto insieme: processo 246 MB (+132 rispetto alla base) | somma 502,443,960.12
+    -A fette : processo 115 MB (+ 0 rispetto alla base) | somma 502,443,960.12
+    +Processo che importa solo pandas: 118 MB (memoria di partenza)
+    +Tutto insieme: processo 358 MB (+240 rispetto alla base) | somma 502,443,960.12
+    +A fette : processo 118 MB (+ 0 rispetto alla base) | somma 502,443,960.12
+--- riga 2807: import os
+    @@ -1,6 +1,6 @@
+    -PID del processo: 183
+    -PID del 'genitore': 171
+    -Interprete Python: /usr/bin/python3
+    -Sistema: Linux-6.18.44-fc-v139-x86_64-with-glibc2.39
+    -Processori logici: 1
+    -Timestamp Unix: 1792465554.987
+    +PID del processo: 614
+    +PID del 'genitore': 555
+    +Interprete Python: (la cartella del manuale)/ambiente/bin/python
+    +Sistema: Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39
+    +Processori logici: 2
+
+blocchi con output atteso: 30 | identici 23 | diversi 7 | senza output sotto 4 | saltati 7

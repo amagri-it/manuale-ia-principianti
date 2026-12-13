@@ -1,0 +1,14 @@
+file ISTAT sha256 7e1da965f6ff6b2b; 3257 documenti; 150 domande; hash del campione 8dfe231d3c2a
+
+Sistemi a confronto (risposta = codice a cui rimanda la nota). A caso: esatta 0.0003
+                                  tutte le 150            codice in una divisione NON letta (24)   codice in una divisione letta (126)
+TF-IDF                            esatta 0.03, top-3 0.19, MRR 0.16   esatta 0.00, top-3 0.12   esatta 0.04, top-3 0.21
+BM25                              esatta 0.11, top-3 0.28, MRR 0.24   esatta 0.04, top-3 0.17   esatta 0.13, top-3 0.30
+mini-BERT, vettori statici        esatta 0.01, top-3 0.01, MRR 0.01   esatta 0.00, top-3 0.00   esatta 0.01, top-3 0.02
+mini-BERT, vettori contestuali    esatta 0.00, top-3 0.00, MRR 0.00   esatta 0.00, top-3 0.00   esatta 0.00, top-3 0.00
+
+Controllo: la domanda è una frase presa dal documento (150 documenti di divisioni lette). Il documento giusto è il primo?
+TF-IDF                            esatta 0.78, top-10 0.99
+BM25                              esatta 0.76, top-10 0.99
+mini-BERT, vettori statici        esatta 0.41, top-10 0.49
+mini-BERT, vettori contestuali    esatta 0.41, top-10 0.49

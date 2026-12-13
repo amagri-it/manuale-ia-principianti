@@ -1,0 +1,16 @@
+# Le versioni esatte con cui sono stati prodotti gli output del manuale (Python 3.13, Linux, senza scheda grafica).
+# Usale se i tuoi numeri sono diversi da quelli del manuale:  pip install -r requirements-provati.txt
+# Funzionano con Python 3.13 e 3.14. Con Python 3.15 la versione di pandas qui indicata non ha un pacchetto pronto:
+# in quel caso usa requirements.txt.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+pyarrow==26.0.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+requests==2.34.2
+openpyxl==3.1.5
+torch==2.15.0
+transformers==5.27.1
+peft==0.22.0
+tokenizers==0.23.3

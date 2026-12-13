@@ -1,0 +1,34 @@
+
+### Impara da: solo inglese (al massimo 40 unioni)
+   unione  1: «h» e «e» stanno vicini 10 volte -> nasce il pezzo «he»
+   unione  2: «Ġt» e «he» stanno vicini 8 volte -> nasce il pezzo «Ġthe»
+   unione  3: «e» e «r» stanno vicini 7 volte -> nasce il pezzo «er»
+   unione  4: «a» e «y» stanno vicini 5 volte -> nasce il pezzo «ay»
+   unione  5: «a» e «t» stanno vicini 5 volte -> nasce il pezzo «at»
+   unione  6: «Ġi» e «s» stanno vicini 4 volte -> nasce il pezzo «Ġis»
+   unione  7: «Ġe» e «v» stanno vicini 4 volte -> nasce il pezzo «Ġev»
+   unione  8: «Ġev» e «er» stanno vicini 4 volte -> nasce il pezzo «Ġever»
+   unione  9: «Ġever» e «y» stanno vicini 4 volte -> nasce il pezzo «Ġevery»
+   unione 10: «Ġd» e «ay» stanno vicini 4 volte -> nasce il pezzo «Ġday»
+   unione 11: «e» e «s» stanno vicini 3 volte -> nasce il pezzo «es»
+   unione 12: «Ġw» e «e» stanno vicini 2 volte -> nasce il pezzo «Ġwe»
+   ... e così via fino a 40 unioni; ora il vocabolario ha 40 pezzi in più delle sole lettere
+   frase inglese : 5 parole -> 5 token: ['Ġthe', 'Ġtemperature', 'Ġrises', 'Ġevery', 'Ġday']
+   frase italiano: 5 parole -> 18 token: ['Ġl', 'a', 'Ġtemperatur', 'a', 'Ġs', 'a', 'l', 'e', 'Ġo', 'g', 'n', 'i', 'Ġg', 'i', 'o', 'r', 'n', 'o']
+
+### Impara da: inglese + italiano (al massimo 40 unioni)
+   unione  1: «e» e «r» stanno vicini 11 volte -> nasce il pezzo «er»
+   unione  2: «Ġt» e «h» stanno vicini 8 volte -> nasce il pezzo «Ġth»
+   unione  3: «Ġth» e «e» stanno vicini 8 volte -> nasce il pezzo «Ġthe»
+   unione  4: «o» e «r» stanno vicini 7 volte -> nasce il pezzo «or»
+   unione  5: «a» e «t» stanno vicini 7 volte -> nasce il pezzo «at»
+   unione  6: «Ġt» e «e» stanno vicini 6 volte -> nasce il pezzo «Ġte»
+   unione  7: «Ġte» e «m» stanno vicini 6 volte -> nasce il pezzo «Ġtem»
+   unione  8: «Ġtem» e «p» stanno vicini 6 volte -> nasce il pezzo «Ġtemp»
+   unione  9: «Ġo» e «g» stanno vicini 5 volte -> nasce il pezzo «Ġog»
+   unione 10: «a» e «y» stanno vicini 5 volte -> nasce il pezzo «ay»
+   unione 11: «Ġtemp» e «er» stanno vicini 4 volte -> nasce il pezzo «Ġtemper»
+   unione 12: «Ġtemper» e «at» stanno vicini 4 volte -> nasce il pezzo «Ġtemperat»
+   ... e così via fino a 40 unioni; ora il vocabolario ha 40 pezzi in più delle sole lettere
+   frase inglese : 5 parole -> 8 token: ['Ġthe', 'Ġtemperature', 'Ġr', 'i', 's', 'es', 'Ġevery', 'Ġday']
+   frase italiano: 5 parole -> 7 token: ['Ġla', 'Ġtemperatura', 'Ġs', 'al', 'e', 'Ġogni', 'Ġgiorno']

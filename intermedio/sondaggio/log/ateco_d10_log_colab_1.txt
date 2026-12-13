@@ -1,0 +1,17 @@
+data 2026-11-01T19:09:14 | python 3.13.18 | numpy 2.1.3
+file note esplicative: 1252185 byte, sha256 7e1da965f6ff6b2b
+righe (con intestazione): 10619; intestazione: ['ORDINE_CODICE_ATECO_2025', 'CODICE_ATECO_2025', 'TITOLO_ITALIANO_ATECO_2025', 'TITOLO_INGLESE_ATECO_2025', 'GERARCHIA_ATECO_2025', 'CODICE_PADRE_ATECO_2025', 'GERARCHIA_PADRE_ATECO_2025', 'NOTA_ITALIANO_ATECO_2025', 'NOTA_INGLESE_ATECO_2025', 'CODICE_TIPO_NOTA', 'CODICE_SOTTOTIPO_NOTA', 'CODICE_PROVENIENZA_NOTA', 'ORDINE_NOTA', 'CODICE_NOTA_COLLEGATO']
+documenti: 3257; parole per documento: mediana 27, massimo 1210
+domande possibili: inclusione 3935, esclusione 3009
+campione fisso: 300 domande, hash a1a86754f13b
+  esempio I_inclusione: Quale codice ATECO 2025 comprende produzione di pizza surgelata o altrimenti conservata?  -> 10.85.04 (esca: None)
+  esempio I_inclusione: Quale codice ATECO 2025 comprende produzione di carne in scatola?  -> 10.13.00 (esca: None)
+  esempio I_inclusione: Quale codice ATECO 2025 comprende riparazione e manutenzione di strumenti ottici e apparecchiature ottiche la cui fabbricazione è classificata nella classe 26.70, se l'uso è principalmente professionale, ad esempio:?  -> 33.13.02 (esca: None)
+  esempio E_esclusione: In quale codice ATECO 2025 si classifica pubblicazione da parte di blogger di testi e fotografie e altri contenuti che non includono video?  -> 58.19.00 (esca: 90.11.02)
+  esempio E_esclusione: In quale codice ATECO 2025 si classifica attività di promozione turistica?  -> 79.90 (esca: 73.11)
+  esempio E_esclusione: In quale codice ATECO 2025 si classifica commercio al dettaglio di videogiochi su supporti fisici?  -> 47.40 (esca: 47.69)
+embedding: intfloat/multilingual-e5-small
+
+3257 documenti; un documento a caso = 0.0003
+  E_esclusione (n=150): TF-IDF: esatta 0.03, top-3 0.19, MRR 0.16, primo = esca 0.29 | embedding: esatta 0.19, top-3 0.37, MRR 0.33, primo = esca 0.19 | miscela 0.7: esatta 0.13, top-3 0.34, MRR 0.29, primo = esca 0.33
+  I_inclusione (n=150): TF-IDF: esatta 0.73, top-3 0.83, MRR 0.81 | embedding: esatta 0.53, top-3 0.69, MRR 0.63 | miscela 0.7: esatta 0.84, top-3 0.95, MRR 0.90

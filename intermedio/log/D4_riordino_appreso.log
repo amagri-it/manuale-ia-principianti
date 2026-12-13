@@ -1,0 +1,14 @@
+addestramento sui semi 0-4 (tre difficoltà): 10100 candidati, 1220 giusti
+
+Esatta per tipo sui semi 5-9 dopo il riordino (a confronto: solo TF-IDF = L 0.74/0.54/0.34, V 0.10/0.10/0.03)
+  solo la similarità (stesso indizio del TF-IDF) dif.1: L 0.66 P 0.79 M 0.45 V 0.10 | dif.2: L 0.56 P 0.47 M 0.28 V 0.11 | dif.3: L 0.36 P 0.12 M 0.10 V 0.03
+  similarità, posizione, sede nella domanda  dif.1: L 0.76 P 0.77 M 0.52 V 0.10 | dif.2: L 0.54 P 0.50 M 0.29 V 0.11 | dif.3: L 0.34 P 0.12 M 0.12 V 0.03
+  ... più «documento approvato»              dif.1: L 0.93 P 0.92 M 0.81 V 0.10 | dif.2: L 0.89 P 0.70 M 0.83 V 0.13 | dif.3: L 0.93 P 0.50 M 0.90 V 0.05
+  ... più «è l'ultimo della serie»           dif.1: L 0.97 P 0.91 M 0.87 V 0.74 | dif.2: L 0.95 P 0.70 M 0.87 V 0.76 | dif.3: L 0.97 P 0.50 M 0.92 V 0.59
+
+Importanza per permutazione (calo di precisione media rimescolando un indizio; semi 5-9, difficoltà 2)
+  documento approvato        0.4858 ± 0.0137
+  posizione                  0.2541 ± 0.0176
+  sede nella domanda         0.2442 ± 0.0082
+  è l'ultimo della serie     0.2434 ± 0.0092
+  similarità                 0.1089 ± 0.0122

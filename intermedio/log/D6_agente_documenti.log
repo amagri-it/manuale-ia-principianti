@@ -1,0 +1,17 @@
+Soglia scelta sui semi 0-4 (guadagno = giuste - 2 x sbagliate; il costo 2 è fissato prima di guardare): 0.0: -0.88, 0.04: -0.88, 0.08: -0.88, 0.12: -0.88, 0.16: -0.61, 0.2: 0.09, 0.24: 0.27, 0.28: 0.14, 0.32: 0.17, 0.36: 0.05, 0.4: 0.00  -> 0.24
+
+Semi 5-9: quota di risposte giuste / sbagliate / rifiutate per tipo
+  dif.1 senza soglia, senza regola           L 0.74/0.26/0.00 | P 0.77/0.23/0.00 | V 0.10/0.90/0.00 | N 0.00/1.00/0.00
+  dif.1 senza soglia, con regola versione    L 0.74/0.26/0.00 | P 0.77/0.23/0.00 | V 0.72/0.28/0.00 | N 0.00/1.00/0.00
+  dif.1 con soglia e regola versione         L 0.44/0.18/0.38 | P 0.55/0.16/0.29 | V 0.15/0.00/0.85 | N 0.00/0.32/0.68
+  dif.2 senza soglia, senza regola           L 0.54/0.46/0.00 | P 0.50/0.50/0.00 | V 0.10/0.90/0.00 | N 0.00/1.00/0.00
+  dif.2 senza soglia, con regola versione    L 0.54/0.46/0.00 | P 0.50/0.50/0.00 | V 0.60/0.40/0.00 | N 0.00/1.00/0.00
+  dif.2 con soglia e regola versione         L 0.30/0.34/0.36 | P 0.36/0.35/0.29 | V 0.23/0.03/0.75 | N 0.00/0.32/0.68
+
+Chiamate sbagliate che un modello potrebbe produrre: l'archivio le rifiuta?
+  JSON valido e corretto     -> eseguita
+  strumento che non esiste   -> RIFIUTATA: strumento sconosciuto: cancella_documento
+  argomento in più           -> RIFIUTATA: argomenti diversi dallo schema
+  id scritto male            -> RIFIUTATA: documento inesistente
+  k scritto a parole         -> RIFIUTATA: argomenti diversi dallo schema
+  testo invece di JSON       -> RIFIUTATA: JSON non valido

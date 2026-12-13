@@ -1,0 +1,24 @@
+file ISTAT sha256 7e1da965f6ff6b2b; frasi di studio 10418, frasi d'esame 1839 (divisioni multiple di 7)
+nell'esame, frasi identiche a una frase di studio: 143 su 1839
+vocabolario letto da ../modello/vocab.txt
+vocabolario 3000; esempio: «A AGRICOLTURA, SILVICOLTURA E PESCA.» -> ['[CLS]', 'A', 'A', '##G', '##R', '##I', '##CO', '##L', '##T', '##U', '##R', '##A']
+parametri: 0.81 milioni
+riferimento banale (indovinare sempre le parole più frequenti dello studio): primo 0.077, primi 5 0.233; a caso: 0.0003
+A) mini-BERT addestrato su tutto lo studio
+  tutto lo studio, epoca  1 ( 20 s): esame primo 0.105, primi 5 0.262 (su 5418 parole nascoste)
+  tutto lo studio, epoca  2 ( 39 s): esame primo 0.143, primi 5 0.290 (su 5418 parole nascoste)
+  tutto lo studio, epoca  4 ( 78 s): esame primo 0.193, primi 5 0.330 (su 5418 parole nascoste)
+  tutto lo studio, epoca  6 (117 s): esame primo 0.232, primi 5 0.365 (su 5418 parole nascoste)
+  tutto lo studio, epoca 12 (228 s): esame primo 0.300, primi 5 0.449 (su 5418 parole nascoste)
+B) frasi già viste nello studio contro frasi nuove (stesso modello)
+  identiche a una di studio  ( 143 frasi): primo 0.477, primi 5 0.667 su 327 parole nascoste
+  nuove                      (1696 frasi): primo 0.283, primi 5 0.425 su 5040 parole nascoste
+C) esempi di frasi nuove dell'esame (una parola nascosta a caso, seme fisso)
+  «28 . 22 . 0 Fabbricazione di apparecchi di so ##llevamento e movimentazione . ...»  nascosta: apparecchi   proposte: ['articoli', 'prodotti', 'manutenzione']
+  «pianificazione finanziaria e di bi ##lan ##cio ; ...»  nascosta: pianificazione proposte: ['attività', 'formazione', 'istruzione']
+  «attività di educa ##zione al patrimonio culturale , cfr . ...»  nascosta: patrimonio   proposte: ['servizi', 'assistenza', 'gas']
+  «erogazione di pres ##tazioni pen ##sioni ##stiche esclusi ##va ##mente per i di ##pendenti del ...»  nascosta: erogazione   proposte: ['attività', 'servizi', 'gestione']
+  «fabbricazione di zu ##cche ##ri chi ##mica ##mente pu ##ri ; ...»  nascosta: fabbricazione proposte: ['fabbricazione', 'attività', 'produzione']
+D) il costo della scala: metà delle frasi di studio contro tutte (stesse epoche)
+  metà dello studio, epoca 12 (105 s): esame primo 0.221, primi 5 0.356 (su 5418 parole nascoste)
+tempo totale 337 s (limite del libro: 300 s su 2 CPU)

@@ -1,0 +1,11 @@
+domande L e N: calibrazione 200, rapporto 200
+nel banco le N sono il 50%; i costi sono pesati come se fossero il 20% (ipotesi dell'uso reale)
+risposte esatte tra le sole L, se si risponde sempre: 0.74
+AUC L contro N sui semi 5-9: massimo di similarità 0.724, margine 0.660   (0,5 = caso)
+
+Costo medio per domanda sui semi 5-9, per diverso costo dell'errore (rifiutare costa sempre 1)
+  errore | rispondi sempre | rifiuta sempre | soglia su similarità (scelta su 0-4) | soglia su margine | quota di risposte date
+       2 |           0.816 |          1.000 | 0.770 (soglia 0.219)              | 0.774 (soglia 0.036) | 64% / 34%
+       3 |           1.224 |          1.000 | 1.052 (soglia 0.231)              | 0.860 (soglia 0.036) | 52% / 34%
+       5 |           2.040 |          1.000 | 0.984 (soglia 0.306)              | 0.984 (soglia 0.047) | 6% / 24%
+      10 |           4.080 |          1.000 | 0.984 (soglia 0.361)              | 0.898 (soglia 0.081) | 1% / 8%
